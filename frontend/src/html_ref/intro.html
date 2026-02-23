@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Documentation | Speech Recognition</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Documentation for Speech Recognition project using RNN models.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="docs_style.css">
+</head>
+<body>
+    <header class="header">
+        <!-- Не то чтобы нужен... -->
+    </header>
+
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <div class="flex-items">
+                <a href="speech.html" class="sidebar-logo">
+                    <img src="images/home.png" alt="Speech Logo" width="48" height="48">
+                </a>
+            </div>
+            
+            <div class="sidebar-tree">
+                <p class="caption" role="heading">
+                    <span class="caption-text">Sections</span>
+                </p>
+                <ul>
+                    <li><a href="welcome.html">Welcome</a></li>
+                    <li><a href="intro.html">Introduction</a></li>
+                    <li><a href="method.html">How It Works</a></li>
+                    <li><a href="model.html">Model Architecture</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <div class="main-content">
+            <article class="article-section">
+                <h1>Task description</h1>
+                <p>Streaming speech recognition is the process of continuously converting audio streams into text in real time. 
+                For the Russian language, this task is complicated by phonetic features, morphology, and a large vocabulary. 
+                Recurrent neural networks (RNNs), specifically xLSTM (Extended Long Short-Term Memory), 
+                are suitable for this task due to their ability to model temporal dependencies and contextual relationships in audio signals.</p>
+                <h2>Project goal</h2>
+                <ul>
+                    <li>Train xLSTM to accept audio streams as input and output text transcripts in real time.</li>
+                    <li>Train the model on large datasets of annotated Russian speech using modern optimization and regularization methods.</li>
+                    <li>Achieve a level of recognition quality comparable to Nvidia's Nero solution, measured by CER and WER accuracy metrics.</li>
+                    <li>Explore architecture options, loss functions, decoders, and attention mechanisms specific to Russian speech.</li>
+                </ul>
+               
+                
+                <table class="table table-borded">
+                    <thead>
+                        <tr>
+                            <th>Dataset</th>
+                            <th>Vosk 0.54</th>
+                            <th>Nemo RNNT Fastconformer</th>
+                            <th>Whisper V3 Turbo</th>
+                            <th>GigaAM2 CTC + LM</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ru Librispeech</td>
+                            <td>9.4</td>
+                            <td>11.2</td>
+                            <td>9.7</td>
+                            <td>4.4</td>
+                        </tr>
+                        <tr>
+                            <td>CommonVoice 12.0</td>
+                            <td>6.1</td>
+                            <td>5.9</td>
+                            <td>6.2</td>
+                            <td>2.9</td>
+                        </tr>
+                        <tr>
+                            <td>Golos Crowd</td>
+                            <td>3.1</td>
+                            <td>2.7</td>
+                            <td>14.5</td>
+                            <td>2.2</td>
+                        </tr>
+                        <tr>
+                            <td>Golos Farfield</td>
+                            <td>6.2</td>
+                            <td>7.1</td>
+                            <td>18.7</td>
+                            <td>4.1</td>
+                        </tr>
+                        <tr>
+                            <td>Sova устройства</td>
+                            <td>11.6</td>
+                            <td>7</td>
+                            <td>16</td>
+                            <td>8.3</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="description" role="note">
+                    <span class="description-text">Table 1. Comparison of CER (%) on various datasets 
+                        (<a href="https://alphacephei.com/nsh/2025/04/18/russian-models.html">Details</a>)</span>
+                </p>
+                
+            </article>
+        </div>
+        
+        <footer class="footer">
+            <div class="container footer-container">
+                <div>&copy; 2025 Speech Recognition Project</div>
+                <div class="footer-links">
+                    <a href="https://github.com/Ar1stok" target="_blank">GitHub</a>
+                    <span>|</span>
+                    <a href="https://t.me/Ar1stock" target="_blank">Telegram</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+    
+    
+</body>
+</html>

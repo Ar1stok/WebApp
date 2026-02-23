@@ -1,0 +1,46 @@
+{
+  "links": [
+    {
+      "id": 1,
+      "title": "Speech Recognition with xLSTM",
+      "url": "https://github.com/Ar1stok/sr_xlstm",
+      "source": "Ar1stok",
+      "description": "Репозиторий основного проекта."
+    },
+    {
+      "id": 2,
+      "title": "xLSTM: Official Repo",
+      "url": "https://github.com/NX-AI/xlstm",
+      "source": "Maximilian Beck et al.",
+      "description": "Официальная реализация архитектуры xLSTM и моделей xLSTM/xLSTM Large от авторов статьи xLSTM: Extended Long Short-Term Memory."
+    },
+    {
+      "id": 3,
+      "title": "Audio xLSTMs: Learning Self-Supervised Audio Representations with xLSTMs",
+      "url": "https://github.com/SarthakYadav/axlstm-official",
+      "source": "Sarthak Yadav et al.",
+      "description": "Официальный репозиторий статьи по AxLSTM с самосупервизируемым обучением аудио-представлений на базе xLSTM, с кодом, весами и скриптами для downstream-задач."
+    },
+    {
+      "id": 4,
+      "title": "xLSTM: Extended Long Short-Term Memory",
+      "url": "https://arxiv.org/pdf/2405.04517",
+      "source": "Maximilian Beck et al.",
+      "description": "Оригинальная статья, в которой вводятся sLSTM и mLSTM, экспоненциальные гейты и xLSTM-блоки, демонстрирующие конкурентную производительность с трансформерами в language modeling."
+    },
+    {
+      "id": 5,
+      "title": "Погружение в xLSTM",
+      "url": "https://datasecrets.ru/articles/10",
+      "source": "DataSecrets",
+      "description": "Обзорная статья на русском языке, популярно объясняющая идеи xLSTM, в том числе роль sLSTM и mLSTM и их преимущества по сравнению с классической LSTM и трансформерами."
+    },
+    {
+      "id": 6,
+      "title": "SOVA Dataset",
+      "url": "https://sova.ai/ru/dataset/",
+      "source": "SOVA",
+      "description": "Официальная страница русско-английского датасета SOVA (~28 853 часов аудио, лицензия CC-BY 4.0) для задач ASR и TTS, регулярно пополняемого новыми записями."
+    }
+  ]
+}

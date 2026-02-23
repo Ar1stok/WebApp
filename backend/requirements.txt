@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+httpx
+pillow
+python-multipart
+alembic
+asyncpg
+fastapi-users[sqlalchemy]
+aiosqlite
